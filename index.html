@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bounce Back</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Big+Shoulders+Display:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="court">
+      <canvas id="game" aria-label="Bounce Back game court"></canvas>
+
+      <div class="overlay" id="overlay">
+        <section class="sheet">
+          <h1 id="ovTitle">Bounce Back</h1>
+          <p id="ovText">Cross the court to the hoop. A hit sends you flying back to the start circle. Time your shield and the bullet goes back at the shooter.</p>
+          <button id="startBtn" class="btn" type="button">
+            <i class="fa-solid fa-play"></i><span id="startLabel">Start game</span>
+          </button>
+          <dl class="keys">
+            <div><dt>Move</dt><dd><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys</dd></div>
+            <div><dt>Shield</dt><dd><kbd>Space</kbd> or click the court</dd></div>
+            <div><dt>Retry level</dt><dd><kbd>R</kbd></dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+
+    <footer class="board">
+      <div class="cell cell-level">
+        <span class="label" id="hudLevelLabel">Level 1 of 10</span>
+        <b class="value" id="hudName">Warm up</b>
+      </div>
+      <div class="cell"><span class="label">Bounces</span><b class="value" id="hudBounces">0</b></div>
+      <div class="cell"><span class="label">Score</span><b class="value" id="hudScore">0</b></div>
+      <div class="cell"><span class="label">Time</span><b class="value" id="hudTime">0:00</b></div>
+    </footer>
+    <p class="credit">Built for Haven Lucknow, organised by Hack Club.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
